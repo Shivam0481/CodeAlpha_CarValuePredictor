@@ -1,0 +1,4 @@
+
+image 1/1 /Users/shivamrajput/.gemini/antigravity/brain/465697a7-5ffb-44c6-bc7b-e57f3d991987/media__1780740866385.png: 224x640 1 oven, 19.4ms
+Speed: 0.8ms preprocess, 19.4ms inference, 0.4ms postprocess per image at shape (1, 3, 224, 640)
+['oven']

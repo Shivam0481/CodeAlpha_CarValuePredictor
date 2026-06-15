@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+pydantic
+scikit-learn
+joblib
+pandas
+cryptography
+ultralytics
+python-multipart
+Pillow
+opencv-python-headless
